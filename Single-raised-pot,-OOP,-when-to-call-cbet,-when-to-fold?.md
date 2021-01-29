@@ -1,3 +1,3 @@
 half pot:
 
-gutshot on straight board
+gutshot on straight board  - fold
